@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background: white;
+    color: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+}
+
+#app {
+    text-align: center;
+}
+
+#header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+#progress {
+    font-size: 16px;
+    color: #666;
+}
+
+#card-container {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+#flashcard {
+    padding: 40px;
+    border: 2px solid black;
+    border-radius: 16px;
+    background: white;
+    width: 100%;
+    transition: transform 0.2s;
+}
+
+#flashcard:hover {
+    transform: translateY(-2px);
+}
+
+.chinese {
+    font-size: 72px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.pinyin {
+    font-size: 24px;
+    color: #666;
+    margin-bottom: 15px;
+    font-style: italic;
+}
+
+.english {
+    font-size: 20px;
+    color: #333;
+}
+
+#buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 500;
+    border: 2px solid black;
+    border-radius: 25px;
+    background: white;
+    color: black;
+    cursor: pointer;
+    transition: all 0.2s;
+    flex: 1;
+    min-width: 150px;
+}
+
+.btn:hover {
+    background: black;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-know {
+    border-color: #22c55e;
+    color: #22c55e;
+}
+
+.btn-know:hover {
+    background: #22c55e;
+    color: white;
+}
+
+.btn-not-sure {
+    border-color: #f59e0b;
+    color: #f59e0b;
+}
+
+.btn-not-sure:hover {
+    background: #f59e0b;
+    color: white;
+}
+
+.btn-dont-know {
+    border-color: #ef4444;
+    color: #ef4444;
+}
+
+.btn-dont-know:hover {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-reset {
+    border-color: #3b82f6;
+    color: #3b82f6;
+    margin-top: 20px;
+}
+
+.btn-reset:hover {
+    background: #3b82f6;
+    color: white;
+}
+
+#completion {
+    padding: 60px 20px;
+}
+
+#completion h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+#completion p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .chinese {
+        font-size: 56px;
+    }
+
+    .pinyin {
+        font-size: 20px;
+    }
+
+    .english {
+        font-size: 18px;
+    }
+
+    #buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        min-width: auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}

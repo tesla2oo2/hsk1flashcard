@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSK1 Vocabulary Learner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="app">
+            <div id="header">
+                <h1>HSK1 Vocabulary</h1>
+                <div id="progress"></div>
+            </div>
+
+            <div id="card-container">
+                <div id="flashcard">
+                    <div class="chinese" id="hanzi"></div>
+                    <div class="pinyin" id="pinyin"></div>
+                    <div class="english" id="english"></div>
+                </div>
+            </div>
+
+            <div id="buttons">
+                <button class="btn btn-dont-know" id="btn-dont-know">I Don't Know</button>
+                <button class="btn btn-not-sure" id="btn-not-sure">I'm Not Sure</button>
+                <button class="btn btn-know" id="btn-know">I Know</button>
+            </div>
+
+            <div id="completion" class="hidden">
+                <h2>🎉 You've finished HSK1!</h2>
+                <p>Congratulations on learning all 150 words!</p>
+                <button class="btn btn-reset" id="btn-reset">Start Over</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
